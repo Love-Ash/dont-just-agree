@@ -1,0 +1,14 @@
+{
+  "name": "hold-the-line",
+  "version": "0.2.0",
+  "author": {
+    "name": "Minjae Kwon"
+  },
+  "description": "Recheck a disputed answer in chat. Weigh the evidence supplied in one message and explain which conclusion it supports or what remains unknown.",
+  "homepage": "https://github.com/Love-Ash/hold-the-line",
+  "repository": "https://github.com/Love-Ash/hold-the-line",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/Love-Ash/hold-the-line/blob/main/plugins/hold-the-line/PRIVACY.md",
+  "displayName": "Hold the Line",
+  "supportUrl": "https://github.com/Love-Ash/hold-the-line/issues"
+}

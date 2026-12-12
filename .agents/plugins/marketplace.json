@@ -1,0 +1,20 @@
+{
+  "name": "hold-the-line",
+  "interface": {
+    "displayName": "Hold the Line"
+  },
+  "plugins": [
+    {
+      "name": "hold-the-line",
+      "source": {
+        "source": "local",
+        "path": "./codex-plugins/hold-the-line"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

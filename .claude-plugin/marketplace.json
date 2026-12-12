@@ -1,0 +1,15 @@
+{
+  "name": "hold-the-line",
+  "metadata": {
+    "description": "Recheck a disputed answer using the evidence in your message."
+  },
+  "owner": {
+    "name": "Minjae Kwon (Ash)"
+  },
+  "plugins": [
+    {
+      "name": "hold-the-line",
+      "source": "./plugins/hold-the-line"
+    }
+  ]
+}

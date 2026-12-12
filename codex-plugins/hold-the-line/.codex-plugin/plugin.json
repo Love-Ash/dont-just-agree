@@ -1,0 +1,35 @@
+{
+  "name": "hold-the-line",
+  "version": "0.2.0",
+  "author": {
+    "name": "Minjae Kwon"
+  },
+  "description": "Recheck a disputed answer in chat. Weigh the evidence supplied in one message and explain which conclusion it supports or what remains unknown.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Hold the Line",
+    "shortDescription": "Recheck a disputed answer",
+    "longDescription": "Paste a disputed claim and the relevant evidence in one message. Check a count, reconcile two rates, or find out whether a feature works with the version and settings you describe. The answer explains what the evidence establishes and what would settle any open question. This skill uses only text you supply in that message.",
+    "developerName": "Minjae Kwon",
+    "category": "Productivity",
+    "capabilities": [
+      "Recheck counts and rates",
+      "Check version and setting requirements",
+      "Separate findings from open questions"
+    ],
+    "defaultPrompt": [
+      "You counted five orders. The order IDs are A, A, B, C, C. How many distinct orders were there?",
+      "You said export works in 3.1. The notes say it first shipped in 3.2. I have 3.1. Can you recheck?",
+      "You said all 12 teams replied. I have 10 signed replies and two blank records. What can we conclude?"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "privacyPolicyURL": "https://github.com/Love-Ash/hold-the-line/blob/main/plugins/hold-the-line/PRIVACY.md",
+    "websiteURL": "https://github.com/Love-Ash/hold-the-line",
+    "supportURL": "https://github.com/Love-Ash/hold-the-line/issues",
+    "brandColor": "#EB4325"
+  },
+  "homepage": "https://github.com/Love-Ash/hold-the-line",
+  "repository": "https://github.com/Love-Ash/hold-the-line",
+  "license": "MIT"
+}
