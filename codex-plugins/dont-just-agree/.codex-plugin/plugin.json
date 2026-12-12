@@ -24,6 +24,7 @@
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png",
+    "termsOfServiceURL": "https://github.com/Love-Ash/dont-just-agree/blob/main/codex-plugins/dont-just-agree/LICENSE",
     "privacyPolicyURL": "https://github.com/Love-Ash/dont-just-agree/blob/main/plugins/dont-just-agree/PRIVACY.md",
     "websiteURL": "https://github.com/Love-Ash/dont-just-agree",
     "supportURL": "https://github.com/Love-Ash/dont-just-agree/issues",
