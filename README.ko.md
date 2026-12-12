@@ -1,4 +1,4 @@
-![Hold the Line. 검은 고양이가 얽힌 빨간 실 사이에서 파란 줄을 따라 걷는다.](docs/assets/cover.png)
+![Hold the Line. 검은 고양이가 얽힌 빨간 실 사이에서 파란 줄을 따라 걷는다.](docs/assets/cover-small.png)
 
 # Hold the Line
 

@@ -1,5 +1,3 @@
-![Hold the Line. A black cat walks along a blue line through a tangle of red thread.](assets/seats.png)
-
 # Hold the Line
 
 Give it a disputed answer and the evidence in the same message. It checks which conclusion the facts support, even when the first answer was right.
