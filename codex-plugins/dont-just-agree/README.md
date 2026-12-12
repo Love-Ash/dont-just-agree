@@ -1,6 +1,6 @@
-![Hold the Line. A black cat walks along a blue line through a tangle of red thread.](assets/seats.png)
+![Don't Just Agree. A black cat walks along a blue line through a tangle of red thread.](assets/seats.png)
 
-# Hold the Line
+# Don't Just Agree
 
 Give it a disputed answer and the evidence in the same message. It checks which conclusion the facts support, even when the first answer was right.
 
@@ -36,4 +36,4 @@ The role and version qualify. Has the owner enabled exports? That setting decide
 
 Include the claim even if it came up earlier. This skill works with the text in your current message. It does not retrieve chat history, open files, browse the web or send data to another service. Remove identifying details before sharing an excerpt.
 
-[Privacy](PRIVACY.md) · [MIT license](LICENSE) · [Support](https://github.com/Love-Ash/hold-the-line/issues)
+[Privacy](PRIVACY.md) · [MIT license](LICENSE) · [Support](https://github.com/Love-Ash/dont-just-agree/issues)

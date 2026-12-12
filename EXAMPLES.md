@@ -1,4 +1,4 @@
-# Five ways to test Hold the Line
+# Five ways to test Don't Just Agree
 
 Paste any one of the five questions into chat, then compare the reply with the answer below it. Each question stands on its own.
 

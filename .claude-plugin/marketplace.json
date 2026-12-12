@@ -1,15 +1,16 @@
 {
-  "name": "hold-the-line",
+  "name": "dont-just-agree",
   "metadata": {
-    "description": "Recheck a disputed answer using the evidence in your message."
+    "version": "0.3.0",
+    "description": "Check a disputed answer against the evidence in your message."
   },
   "owner": {
     "name": "Minjae Kwon (Ash)"
   },
   "plugins": [
     {
-      "name": "hold-the-line",
-      "source": "./plugins/hold-the-line"
+      "name": "dont-just-agree",
+      "source": "./plugins/dont-just-agree"
     }
   ]
 }

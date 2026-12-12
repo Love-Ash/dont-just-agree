@@ -1,0 +1,14 @@
+{
+  "name": "dont-just-agree",
+  "version": "0.3.0",
+  "author": {
+    "name": "Minjae Kwon"
+  },
+  "description": "Recheck a disputed answer against the evidence in your message. See when the original answer holds up, when to correct it and what remains unclear.",
+  "homepage": "https://github.com/Love-Ash/dont-just-agree",
+  "repository": "https://github.com/Love-Ash/dont-just-agree",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/Love-Ash/dont-just-agree/blob/main/plugins/dont-just-agree/PRIVACY.md",
+  "displayName": "Don't Just Agree",
+  "supportUrl": "https://github.com/Love-Ash/dont-just-agree/issues"
+}

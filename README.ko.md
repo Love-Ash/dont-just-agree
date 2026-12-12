@@ -1,10 +1,10 @@
-![Hold the Line. 검은 고양이가 얽힌 빨간 실 사이에서 파란 줄을 따라 걷는다.](docs/assets/cover-small.png)
+![Don't Just Agree. 검은 고양이가 얽힌 빨간 실 사이에서 파란 줄을 따라 걷는다.](docs/assets/cover-small.png)
 
-# Hold the Line
+# Don't Just Agree
 
 답변을 듣고 이상해서 되물었더니 이번에는 내가 한 말을 그대로 따라 한다. 그러면 어느 쪽을 믿어야 할까?
 
-Hold the Line은 먼저 나온 답과 새로 제기한 의문을 같은 자료에 비춰 본다. 계산을 고쳐야 할 때와 처음 답이 맞는 경우, 자료가 더 필요한 경우를 구분한다.
+Don't Just Agree는 처음 답과 반론을 같은 자료에 비춰 본다. 숫자가 다르면 직접 다시 계산하고, 어느 쪽이 맞는지 가리기 어려우면 무엇을 더 확인해야 하는지 짚어 준다.
 
 ## 두 방의 좌석은 얼마나 찼을까?
 
@@ -30,4 +30,4 @@ Hold the Line은 먼저 나온 답과 새로 제기한 의문을 같은 자료�
 
 [설치 방법](README.md#install)을 따라 Claude Code나 Codex에 추가한다. 확인할 문장과 근거를 한 메시지에 넣는다. 이전 대화나 파일을 찾아보지 않으며 검색이나 명령 실행도 하지 않는다. 원문에서 이름이나 계정 정보는 지운 뒤 필요한 부분만 붙여 넣는다.
 
-[검산 예제 다섯 가지](EXAMPLES.md) · [개인정보 처리 안내](plugins/hold-the-line/PRIVACY.md) · [MIT 라이선스](LICENSE)
+[검산 예제 다섯 가지](EXAMPLES.md) · [개인정보 처리 안내](plugins/dont-just-agree/PRIVACY.md) · [MIT 라이선스](LICENSE)

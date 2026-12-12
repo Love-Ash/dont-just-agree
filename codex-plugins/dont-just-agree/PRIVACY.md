@@ -1,6 +1,6 @@
-# Hold the Line privacy notice
+# Don't Just Agree privacy notice
 
-Hold the Line asks for the disputed claim and the evidence you choose to include in the same message. A short excerpt is enough. Remove names, contact details, account numbers, and other sensitive information before you send it.
+Don't Just Agree asks for the disputed claim and the evidence you choose to include in the same message. A short excerpt is enough. Remove names, contact details, account numbers, and other sensitive information before you send it.
 
 The chat service processes your message and the response. Its privacy terms and your account or workspace settings govern access, retention, and deletion. Use the service's chat controls to manage the conversation.
 

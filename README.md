@@ -1,4 +1,4 @@
-![Hold the Line. A black cat walks along a blue line through a tangle of red thread.](docs/assets/cover.png)
+![Don't Just Agree. A black cat walks along a blue line through a tangle of red thread.](docs/assets/cover.png)
 
 <div align="center">
 
@@ -6,9 +6,11 @@
 
 </div>
 
-# Hold the Line
+# Don't Just Agree
 
-Sometimes a confident correction is wrong, too. Give Hold the Line a claim and the evidence in one message. It will check the calculation, explain which answer holds up, or tell you what fact would settle the question.
+You ask, “Are you sure?” The answer changes. Which version should you trust?
+
+Paste the disputed claim and the evidence into one message. Don't Just Agree checks which answer the evidence supports. If neither answer holds up, it explains why.
 
 ## Are you sure it was 75%?
 
@@ -43,11 +45,11 @@ The receipt establishes a lower bound of one. The search missed a known refund, 
 <summary>Claude Code</summary>
 
 ```sh
-claude plugin marketplace add Love-Ash/hold-the-line
-claude plugin install hold-the-line@hold-the-line
+claude plugin marketplace add Love-Ash/dont-just-agree
+claude plugin install dont-just-agree@dont-just-agree
 ```
 
-[Read the Claude skill](plugins/hold-the-line/skills/hold-the-line/SKILL.md)
+[Read the Claude skill](plugins/dont-just-agree/skills/dont-just-agree/SKILL.md)
 
 </details>
 
@@ -55,11 +57,11 @@ claude plugin install hold-the-line@hold-the-line
 <summary>Codex</summary>
 
 ```sh
-codex plugin marketplace add Love-Ash/hold-the-line
-codex plugin add hold-the-line@hold-the-line
+codex plugin marketplace add Love-Ash/dont-just-agree
+codex plugin add dont-just-agree@dont-just-agree
 ```
 
-[Read the Codex skill](codex-plugins/hold-the-line/skills/hold-the-line/SKILL.md)
+[Read the Codex skill](codex-plugins/dont-just-agree/skills/dont-just-agree/SKILL.md)
 
 </details>
 
@@ -69,4 +71,4 @@ Include the disputed sentence, the relevant figures and any assumptions in one m
 
 The plugin has no server or storage. The chat service still processes your message. Omit private details, including in public issues.
 
-[Privacy](plugins/hold-the-line/PRIVACY.md) · [Report an issue](https://github.com/Love-Ash/hold-the-line/issues) · [MIT license](LICENSE)
+[Privacy](plugins/dont-just-agree/PRIVACY.md) · [Report an issue](https://github.com/Love-Ash/dont-just-agree/issues) · [MIT license](LICENSE)

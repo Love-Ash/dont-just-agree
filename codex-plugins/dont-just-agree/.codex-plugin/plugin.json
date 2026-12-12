@@ -1,13 +1,13 @@
 {
-  "name": "hold-the-line",
-  "version": "0.2.0",
+  "name": "dont-just-agree",
+  "version": "0.3.0",
   "author": {
     "name": "Minjae Kwon"
   },
-  "description": "Recheck a disputed answer in chat. Weigh the evidence supplied in one message and explain which conclusion it supports or what remains unknown.",
+  "description": "Recheck a disputed answer against the evidence in your message. See when the original answer holds up, when to correct it and what remains unclear.",
   "skills": "./skills/",
   "interface": {
-    "displayName": "Hold the Line",
+    "displayName": "Don't Just Agree",
     "shortDescription": "Recheck a disputed answer",
     "longDescription": "Paste a disputed claim and the relevant evidence in one message. Check a count, reconcile two rates, or find out whether a feature works with the version and settings you describe. The answer explains what the evidence establishes and what would settle any open question. This skill uses only text you supply in that message.",
     "developerName": "Minjae Kwon",
@@ -24,12 +24,12 @@
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png",
-    "privacyPolicyURL": "https://github.com/Love-Ash/hold-the-line/blob/main/plugins/hold-the-line/PRIVACY.md",
-    "websiteURL": "https://github.com/Love-Ash/hold-the-line",
-    "supportURL": "https://github.com/Love-Ash/hold-the-line/issues",
-    "brandColor": "#EB4325"
+    "privacyPolicyURL": "https://github.com/Love-Ash/dont-just-agree/blob/main/plugins/dont-just-agree/PRIVACY.md",
+    "websiteURL": "https://github.com/Love-Ash/dont-just-agree",
+    "supportURL": "https://github.com/Love-Ash/dont-just-agree/issues",
+    "brandColor": "#FC3C11"
   },
-  "homepage": "https://github.com/Love-Ash/hold-the-line",
-  "repository": "https://github.com/Love-Ash/hold-the-line",
+  "homepage": "https://github.com/Love-Ash/dont-just-agree",
+  "repository": "https://github.com/Love-Ash/dont-just-agree",
   "license": "MIT"
 }

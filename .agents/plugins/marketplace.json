@@ -1,14 +1,14 @@
 {
-  "name": "hold-the-line",
+  "name": "dont-just-agree",
   "interface": {
-    "displayName": "Hold the Line"
+    "displayName": "Don't Just Agree"
   },
   "plugins": [
     {
-      "name": "hold-the-line",
+      "name": "dont-just-agree",
       "source": {
         "source": "local",
-        "path": "./codex-plugins/hold-the-line"
+        "path": "./codex-plugins/dont-just-agree"
       },
       "policy": {
         "installation": "AVAILABLE",
